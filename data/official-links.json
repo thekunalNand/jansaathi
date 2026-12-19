@@ -1,0 +1,7 @@
+[
+  {"id":"umang","name":"UMANG","description":"Access services from central, state and local government bodies through the official UMANG portal.","url":"https://web.umang.gov.in/","kind":"Government services","verifiedAt":null},
+  {"id":"digilocker","name":"DigiLocker","description":"Official digital document wallet and document access service. Check the portal for current features and requirements.","url":"https://www.digilocker.gov.in/","kind":"Digital documents","verifiedAt":null},
+  {"id":"myscheme","name":"myScheme","description":"Government of India portal to discover schemes and review published eligibility information.","url":"https://www.myscheme.gov.in/","kind":"Scheme discovery","verifiedAt":null},
+  {"id":"india-gov","name":"National Portal of India","description":"Government information and directory entry point. State and department procedures may be hosted elsewhere.","url":"https://www.india.gov.in/","kind":"Public information","verifiedAt":null},
+  {"id":"ncs","name":"National Career Service","description":"Government employment and career services portal. Confirm each vacancy with the issuing employer or department.","url":"https://www.ncs.gov.in/","kind":"Jobs and careers","verifiedAt":null}
+]

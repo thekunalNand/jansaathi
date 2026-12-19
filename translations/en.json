@@ -1,0 +1,14 @@
+{
+  "languageName": "English",
+  "translationStatus": "Reviewed starter UI",
+  "navServices": "Services",
+  "navSchemes": "Schemes",
+  "navSafety": "Stay safe",
+  "languageLabel": "Choose language",
+  "heroTitle": "Government services,<br><em>explained simply.</em>",
+  "heroIntro": "Find plain-language starting points for certificates, schemes and public services. We’ll guide you to official sources for the next step.",
+  "searchLabel": "Search services, documents or topics",
+  "searchPlaceholder": "Try “birth certificate” or “DigiLocker”",
+  "searchButton": "Search",
+  "voiceHint": "You can type instead. Voice availability depends on your browser."
+}
